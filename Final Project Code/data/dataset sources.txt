@@ -1,2 +1,6 @@
 Spatiotemporal dataset can be found here: https://www.kaggle.com/datasets/mohammedbellosani/rde-72-spatiotemporal-cfd-dataset?resource=download
+The two files from this dataset that were used for training the PIML and for data visualization are the "RDE_hybrid_dataset_v9.csv" and "rde_full_dataset_72cases.npz"
+
+
 The matlab RDE simulator can be found here: https://www.mathworks.com/matlabcentral/fileexchange/183636-rde-simulator
+Using the matlab RDE simulator, several cases were simulated and the respective data can be found in "matlab_cases.csv" found in this folder
