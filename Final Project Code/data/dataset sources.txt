@@ -1,0 +1,2 @@
+Spatiotemporal dataset can be found here: https://www.kaggle.com/datasets/mohammedbellosani/rde-72-spatiotemporal-cfd-dataset?resource=download
+The matlab RDE simulator can be found here: https://www.mathworks.com/matlabcentral/fileexchange/183636-rde-simulator
