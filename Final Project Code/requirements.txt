@@ -1,1 +1,1 @@
-(placeholder)
+The environment.yml file is required to run the python code. All seeds should be present in the code to allow for reproducibility of results
